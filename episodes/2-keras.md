@@ -69,7 +69,7 @@ require a more complex neural network.
 :::
 
 ## 1. Formulate/outline the problem: penguin classification
-In this episode we will be using the [`palmerpenguins` dataset](https://allisonhorst.github.io/palmerpenguins/), published in 2020 by Allison M. Horst, Alison Presmanes Hill, and Kristen B. Gorman ([Zenodo archive](https://zenodo.org/records/3960218)). It contains measurements on three different species of penguins: Chinstrap, Gentoo, and Adélie.
+In this episode we will be using the [`palmerpenguins` dataset](https://doi.org/10.5281/zenodo.3960218) (Horst AM, Hill AP, Gorman KB, 2020). It contains measurements on three different species of penguins: Chinstrap, Gentoo, and Adélie.
 
 We will use the penguin dataset to train a neural network which can classify which species a
 penguin belongs to, based on their physical characteristics.
