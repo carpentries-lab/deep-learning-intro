@@ -69,26 +69,28 @@ require a more complex neural network.
 :::
 
 ## 1. Formulate/outline the problem: penguin classification
-In this episode we will be using the [penguin dataset](https://zenodo.org/record/3960218). This is a dataset that was published in 2020 by Allison Horst and contains data on three different species of the penguins.
+In this episode we will be using the [`palmerpenguins` dataset](https://allisonhorst.github.io/palmerpenguins/), published in 2020 by Allison M. Horst, Alison Presmanes Hill, and Kristen B. Gorman ([Zenodo archive](https://zenodo.org/records/3960218)). It contains measurements on three different species of penguins: Chinstrap, Gentoo, and Adélie.
 
 We will use the penguin dataset to train a neural network which can classify which species a
 penguin belongs to, based on their physical characteristics.
 
 ::: callout
 ## Goal
-The goal is to predict a penguins' species using the attributes available in this dataset.
+The goal is to predict a penguin's species using the attributes available in this dataset.
 :::
 
-The `palmerpenguins` data contains size measurements for three penguin species observed on three islands in the Palmer Archipelago, Antarctica.
-The physical attributes measured are flipper length, beak length, beak width, body mass, and sex.
+The `palmerpenguins` data contains size measurements for three penguin species (Chinstrap, Gentoo, and Adélie) observed on three islands in the Palmer Archipelago, Antarctica.
+The physical attributes measured are flipper length, bill length (along the dorsal ridge atop the bill, recorded as "culmen length" in the raw data), bill depth (vertical height of the bill, recorded as "culmen depth" in the raw data), body mass, and sex.
 
-![*Artwork by @allison_horst*][palmer-penguins]
-
-
-![*Artwork by @allison_horst*][penguin-beaks]
+![*Artwork by Allison Horst (@allison_horst)*][palmer-penguins]
 
 
-These data were collected from 2007 - 2009 by Dr. Kristen Gorman with the [Palmer Station Long Term Ecological Research Program](https://lternet.edu/site/palmer-antarctica-lter/), part of the [US Long Term Ecological Research Network](https://lternet.edu/). The data were imported directly from the [Environmental Data Initiative](https://edirepository.org/) (EDI) Data Portal, and are available for use by CC0 license ("No Rights Reserved") in accordance with the [Palmer Station Data Policy](https://lternet.edu/data-access-policy/).
+![*Artwork by Allison Horst (@allison_horst)*][penguin-beaks]
+
+
+These data were collected from 2007 - 2009 by Dr. Kristen Gorman with the [Palmer Station Long Term Ecological Research Program](https://lternet.edu/site/palmer-antarctica-lter/), part of the [US Long Term Ecological Research Network](https://lternet.edu/). The data were imported directly from the [Environmental Data Initiative](https://edirepository.org/) (EDI) Data Portal, and are available for use by CC0 license ("No Rights Reserved") in accordance with the [Palmer Station Data Policy](https://lternet.edu/data-access-policy/). To cite the dataset and artwork package in publications, use:
+
+> Horst AM, Hill AP, Gorman KB (2020). *palmerpenguins: Palmer Archipelago (Antarctica) penguin data*. R package version 0.1.0. [https://allisonhorst.github.io/palmerpenguins/](https://allisonhorst.github.io/palmerpenguins/) (DOI: [10.5281/zenodo.3960218](https://doi.org/10.5281/zenodo.3960218)).
 
 ## 2. Identify inputs and outputs
 To identify the inputs and outputs that we will use to design the neural network we need to familiarize
@@ -869,10 +871,10 @@ Length: 69, dtype: object
 
 
 [palmer-penguins]: fig/palmer_penguins.png "Palmer Penguins"
-{alt='Illustration of the three species of penguins found in the Palmer Archipelago, Antarctica: Chinstrap, Gentoo and Adele'}
+{alt='Illustration by Allison Horst of the three penguin species found in the Palmer Archipelago, Antarctica, labeled above each bird: "CHINSTRAP!" on a purple splash, "GENTOO!" on a teal splash, and "ADÉLIE!" on an orange splash.'}
 
 [penguin-beaks]: fig/culmen_depth.png "Culmen Depth"
-{alt='Illustration of how the beak dimensions were measured. In the raw data, bill dimensions are recorded as "culmen length" and "culmen depth". The culmen is the dorsal ridge atop the bill.'}
+{alt='Side-profile illustration by Allison Horst of a Gentoo penguin head explaining how bill dimensions are measured: a curved arrow along the top ridge of the bill is labeled "Bill length", and a vertical arrow spanning the height of the bill is labeled "Bill depth". Note in the figure: In the raw data, bill dimensions are recorded as "culmen length" and "culmen depth". The culmen is the dorsal ridge atop the bill.'}
 
 [pairplot]: fig/pairplot.png "Pair Plot"
 {alt='Grid of scatter plots and histograms comparing observed values of the four physicial attributes (features) measured in the penguins sampled. Scatter plots illustrate the distribution of values observed for each pair of features. On the diagonal, where one feature would be compared with itself, histograms are displayed that show the distribution of values observed for that feature, coloured according to the species of the individual sampled. The pair plot shows distinct but overlapping clusters of data points representing the different species, with no pair of features providing a clean separation of clusters on its own.'}

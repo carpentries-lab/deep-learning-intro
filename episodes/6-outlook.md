@@ -32,8 +32,16 @@ You don't have to use this project as an example.
 It works best to use a suitable deep learning project that you know well and are passionate about.
 :::
 
-We will have a look at [this notebook](https://github.com/matchms/ms2deepscore/blob/0.4.0/notebooks/MS2DeepScore_tutorial.ipynb).
-It is part of the codebase for [this paper](https://doi.org/10.1186/s13321-021-00558-4).
+We will have a look at [this notebook](https://github.com/matchms/ms2deepscore/blob/0.4.0/notebooks/MS2DeepScore_tutorial.ipynb),
+which is part of the codebase for [this paper](https://doi.org/10.1186/s13321-021-00558-4).
+For the exercise below, read through the code and saved output cells directly in your browser rather than executing the notebook locally.
+
+::: callout
+## Compatibility note for MS2DeepScore 2.x
+The `v0.4.0` notebook linked above was written for an earlier TensorFlow/Keras release of `ms2deepscore` (using `SpectrumBinner`) and will raise an `ImportError` if executed with `ms2deepscore >= 2.0`, which migrated to PyTorch and changed its API.
+We keep this static `v0.4.0` notebook for the walk-through below because its Keras training code (`Dense`, `BatchNormalization`, `Dropout`, `EarlyStopping`, and `Adam`) matches the syntax taught in this course.
+If you want to run MS2DeepScore hands-on with a current installation, follow the updated [MS2DeepScore 2.x tutorial notebook](https://github.com/matchms/ms2deepscore/blob/main/notebooks/tutorials/ms2deepscore_tutorial.ipynb) for pretrained model inference, molecular networking, and spectral embeddings.
+:::
 
 In short, the deep learning problem is that of finding out how similar two molecules are in terms of their molecular properties,
 based on their mass spectrum.
